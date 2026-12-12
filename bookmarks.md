@@ -348,7 +348,7 @@
 - [Twilio](https://www.twilio.com/docs/lookup/v2-api)
 - [UK Phone Book](https://www.ukphonebook.com/)
 - [UniCourt](https://unicourt.com/)
-- [User Search](https://www.usersearch.org/)
+- [User Search](https://usersearch.com/) — Some username searches are free without an account; full access requires an account and premium data is paid.
 - [User Searcher](https://www.user-searcher.com/)
 - [user-scanner](https://github.com/kaifcodec/user-scanner.git)
 - [USPhoneBook](https://www.usphonebook.com/)
